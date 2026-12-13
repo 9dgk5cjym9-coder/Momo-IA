@@ -1,0 +1,33 @@
+MOMO IA — PACCHETTO DI COLLEGAMENTO AI
+
+Contenuto:
+- index.html: sito web da pubblicare su Ship.page
+- worker.js: backend Cloudflare Worker che chiama Workers AI
+- wrangler.toml: configurazione per il binding AI
+
+IMPORTANTE:
+- Il Worker non è ancora pubblicato: questo pacchetto contiene il codice.
+- Serve un account Cloudflare e la pubblicazione del Worker.
+- Un adulto deve gestire la creazione dell'account e accettare le condizioni del servizio, se richiesto.
+- Piano gratuito Workers AI: 10.000 Neurons al giorno secondo la pagina prezzi; il limite può cambiare e le richieste possono fallire se esaurito.
+- Non attivare un piano a pagamento. Se Cloudflare chiede una carta o un upgrade, fermarsi.
+- Non condividere credenziali, password o chiavi.
+
+PASSI GENERALI (da fare con un adulto):
+1. Aprire https://dash.cloudflare.com/ e accedere.
+2. Workers & Pages > Create application > Create Worker.
+3. Creare un Worker chiamato momo-ia e aprire Edit Code.
+4. Sostituire il codice di esempio con il contenuto di worker.js e salvare/deploy.
+5. Nelle impostazioni del Worker, aggiungere il binding AI (Workers AI) con nome variabile AI, poi distribuire di nuovo.
+   In alternativa, usare il file wrangler.toml con Wrangler da un computer.
+6. In Settings > Variables and Secrets aggiungere una variabile di testo:
+   ALLOWED_ORIGIN = URL COMPLETO DEL SITO SHIP.PAGE (esempio: https://nome.ship.page).
+   Inserire esattamente il dominio mostrato nella barra del browser, senza percorso finale.
+7. Deploy. Copiare l'URL del Worker che termina in workers.dev.
+8. Aprire index.html in un editor di testo e sostituire:
+   INSERISCI_QUI_URL_DEL_TUO_WORKER
+   con l'URL completo del Worker, ad esempio https://momo-ia.nomeutente.workers.dev
+9. Caricare il nuovo index.html su Ship.page e pubblicarlo.
+10. Testare la chat. Se non funziona, controllare che ALLOWED_ORIGIN corrisponda esattamente all'indirizzo Ship.page.
+
+Per una configurazione solo da dashboard, le schermate e i nomi dei pulsanti possono cambiare nel tempo. Non inviare a nessuno password o codici di accesso.

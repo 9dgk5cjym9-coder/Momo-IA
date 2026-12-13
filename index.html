@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="it">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101025">
+<title>Momo IA — Il tuo assistente digitale</title>
+<style>
+:root{--bg:#0d0d1d;--panel:#17172c;--panel2:#20203a;--text:#f4f3ff;--muted:#aaa9c6;--purple:#8b5cf6;--cyan:#4de1d2;--line:#30304d}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 15% 0%,#29204d 0,transparent 36%),radial-gradient(circle at 100% 30%,#123b45 0,transparent 28%),var(--bg);color:var(--text);font:16px/1.5 system-ui,-apple-system,Segoe UI,sans-serif;min-height:100vh}
+.wrap{max-width:1050px;margin:auto;padding:20px}.top{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:8px 0 24px}.brand{display:flex;align-items:center;gap:11px;font-weight:800;font-size:21px}.logo{width:42px;height:42px;border-radius:14px;background:linear-gradient(135deg,var(--purple),var(--cyan));display:grid;place-items:center;color:#111126;font-weight:900;font-size:21px}.pill{font-size:12px;color:#c9c4ff;border:1px solid #62529b;background:#282044;padding:6px 10px;border-radius:99px}
+.hero{text-align:center;padding:32px 10px 24px}.eyebrow{color:var(--cyan);font-size:12px;letter-spacing:2px;font-weight:800;text-transform:uppercase}.hero h1{font-size:clamp(34px,7vw,58px);line-height:1.04;letter-spacing:-2px;margin:12px 0}.grad{background:linear-gradient(90deg,#c3a9ff,#72f3e5);-webkit-background-clip:text;background-clip:text;color:transparent}.hero p{color:var(--muted);max-width:620px;margin:0 auto}
+.layout{display:grid;grid-template-columns:260px 1fr;gap:16px;margin-top:22px}.side,.chat{background:#151529ef;border:1px solid var(--line);border-radius:22px;box-shadow:0 18px 60px #0003}.side{padding:18px;height:max-content}.side h3{margin:0 0 12px;font-size:14px;color:#d9d5f7}.quick{width:100%;text-align:left;background:var(--panel2);color:var(--text);border:1px solid transparent;padding:12px;border-radius:13px;margin:5px 0;cursor:pointer;font:inherit}.quick:hover{border-color:#8066d8;background:#292448}.quick small{display:block;color:var(--muted);font-size:12px}.note{font-size:12px;color:var(--muted);margin-top:16px;padding-top:14px;border-top:1px solid var(--line)}
+.chat{min-height:560px;display:flex;flex-direction:column;overflow:hidden}.chathead{padding:17px 20px;border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between}.chathead strong{font-size:15px}.status{font-size:12px;color:var(--cyan)}.messages{padding:20px;flex:1;min-height:340px;max-height:520px;overflow:auto;display:flex;flex-direction:column;gap:13px}.msg{max-width:88%;padding:13px 15px;border-radius:16px;white-space:pre-wrap;overflow-wrap:anywhere}.bot{align-self:flex-start;background:#24243e;border:1px solid #353552}.user{align-self:flex-end;background:linear-gradient(135deg,#6944c7,#4d54a8);color:white}.composer{padding:14px;border-top:1px solid var(--line);display:flex;gap:9px}.composer input{flex:1;min-width:0;background:#202039;color:white;border:1px solid #3a3a5b;border-radius:14px;padding:14px;font:inherit;outline:none}.composer input:focus{border-color:var(--purple)}.send{border:0;border-radius:14px;padding:0 18px;background:linear-gradient(135deg,var(--purple),#4cbfb7);color:#0d1020;font-weight:800;font-size:15px;cursor:pointer}.send:disabled{opacity:.5}.foot{text-align:center;color:#777792;font-size:12px;padding:18px 0 8px}.features{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:18px 0}.feature{background:#17172b;border:1px solid var(--line);border-radius:16px;padding:15px}.feature b{display:block;margin:5px 0}.feature span{font-size:13px;color:var(--muted)}.warning{font-size:12px;color:#c6c1df;background:#211e37;border:1px solid #41365f;padding:11px 13px;border-radius:12px;margin:14px 0 0}
+@media(max-width:720px){.wrap{padding:14px}.layout{grid-template-columns:1fr}.side{order:2}.chat{min-height:530px}.features{grid-template-columns:1fr}.hero{padding-top:22px}.pill{display:none}}
+</style></head>
+<body><div class="wrap">
+<header class="top"><div class="brand"><div class="logo">M</div><span>Momo <span class="grad">IA</span></span></div><div class="pill">ASSISTENTE AI</div></header>
+<section class="hero"><div class="eyebrow">La tua idea, un passo alla volta</div><h1>Ciao, sono <span class="grad">Momo IA.</span></h1><p>Uno spazio per studiare, tradurre, organizzare le idee e imparare cose nuove.</p></section>
+<div class="layout"><aside class="side"><h3>✨ Prova a chiedermi</h3>
+<button class="quick" data-prompt="Aiutami a organizzare lo studio per una verifica.">📚 Aiuto compiti<small>Organizza lo studio</small></button>
+<button class="quick" data-prompt="Spiegami in modo semplice che cos'è un'equazione.">🧠 Spiegazioni<small>Argomenti spiegati facile</small></button>
+<button class="quick" data-prompt="Dammi un'idea creativa per un progetto.">💡 Idee e creatività<small>Trova nuove ispirazioni</small></button>
+<button class="quick" data-prompt="Traduci in inglese: oggi vado a scuola.">🌍 Lingue<small>Supporto per le lingue</small></button>
+<div class="note">Momo IA usa un modello AI sul server. Non inserire password, dati personali o informazioni private.</div></aside>
+<main class="chat"><div class="chathead"><strong>💬 Chat con Momo</strong><span class="status" id="status">● Pronto</span></div>
+<div class="messages" id="messages" aria-live="polite"><div class="msg bot">Ciao! 👋 Sono Momo IA. Scrivimi quello che vuoi sapere e proverò ad aiutarti.</div></div>
+<form class="composer" id="form"><input id="prompt" autocomplete="off" maxlength="2000" placeholder="Scrivi un messaggio a Momo..." aria-label="Scrivi un messaggio"><button class="send" id="send" type="submit">Invia ➤</button></form></main></div>
+<section class="features"><div class="feature">📖 <b>Studia con metodo</b><span>Suddividi gli argomenti e crea un piano di ripasso.</span></div><div class="feature">🌐 <b>Impara le lingue</b><span>Fai pratica e prepara le tue traduzioni.</span></div><div class="feature">🚀 <b>Libera le idee</b><span>Raccogli spunti per progetti e attività.</span></div></section>
+<div class="warning">Le risposte sono generate da un servizio AI e possono contenere errori. Verifica le informazioni importanti e non condividere dati personali.</div><footer class="foot">Momo IA · Assistente digitale</footer></div>
+<script>
+/* Dopo aver pubblicato il Worker, sostituisci l'URL qui sotto con il suo indirizzo workers.dev. */
+const API_URL = "INSERISCI_QUI_URL_DEL_TUO_WORKER";
+const messages=document.getElementById('messages'), input=document.getElementById('prompt'), form=document.getElementById('form'), send=document.getElementById('send'), statusEl=document.getElementById('status');
+let history=[];
+function add(text,who){const el=document.createElement('div');el.className='msg '+who;el.textContent=text;messages.appendChild(el);messages.scrollTop=messages.scrollHeight;return el}
+async function sendMessage(q){add(q,'user');history.push({role:'user',content:q});history=history.slice(-8);send.disabled=true;statusEl.textContent='● Sto pensando…';
+ if(API_URL.startsWith('INSERISCI_')){add('Il collegamento al server non è ancora configurato. Completa prima la pubblicazione del Worker Cloudflare e inserisci il suo URL nel file index.html.','bot');send.disabled=false;statusEl.textContent='● Da configurare';return}
+ try{const r=await fetch(API_URL.replace(/\/$/,'')+'/api/chat',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({messages:history})});const data=await r.json();if(!r.ok)throw new Error(data.error||'Errore del servizio');const answer=data.reply||'Non ho ricevuto una risposta.';add(answer,'bot');history.push({role:'assistant',content:answer});history=history.slice(-8);statusEl.textContent='● Online'}
+ catch(e){add('Non riesco a raggiungere Momo in questo momento. Controlla il collegamento o riprova più tardi.','bot');statusEl.textContent='● Connessione non disponibile'}
+ finally{send.disabled=false;input.focus()}
+}
+form.addEventListener('submit',e=>{e.preventDefault();const q=input.value.trim();if(!q)return;input.value='';sendMessage(q)});
+document.querySelectorAll('[data-prompt]').forEach(b=>b.addEventListener('click',()=>{input.value=b.dataset.prompt;input.focus()}));
+</script></body></html>
